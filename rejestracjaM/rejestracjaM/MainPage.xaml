@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="rejestracjaM.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label 
+                Text="Rejestruj konto"
+                BackgroundColor="#008080"
+                TextColor="white"
+                FontSize="Large"/>
+            <Label
+                Text="Podaj e-mail:"/>
+            <Entry 
+                x:Name="email"
+                Placeholder="email"
+                HorizontalOptions="Fill"/>
+            <Label
+                Text="Podaj hasło:"/>
+            <Entry 
+                x:Name="haslo1"
+                Placeholder="hasło"
+                IsPassword="True"
+                HorizontalOptions="Fill"/>
+            <Label
+                Text="Powtórz hasło:"/>
+            <Entry 
+                x:Name="haslo2"
+                Placeholder="Powtórz hasło"
+                IsPassword="True"
+                HorizontalOptions="Fill"/>
+            <Button
+                Text="ZATWIERDŹ"
+                HorizontalOptions="Center"
+                Clicked="rejestruj"
+                BackgroundColor="Gray"/>
+            <Label
+                x:Name="komunikaty"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
